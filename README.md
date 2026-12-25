@@ -46,6 +46,21 @@ Print settings: PETG, 0.2 mm layer height, no supports.
 | `./print/stl/middle_part.stl` | <img src="./print/png/middle_part.png" alt="Middle part" width="300"/> | 1        |       |
 | `./print/stl/upper_part.stl`  | <img src="./print/png/upper_part.png" alt="Upper part" width="300"/> | 1        |       |
 
+### Print time and material
+
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports.
+
+The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
+
+**Panel**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `lower_part.stl` | <img src="print/png/lower_part.png" width="200"/> | 1 | as loaded | 37 min | 20 g |
+| `middle_part.stl` | <img src="print/png/middle_part.png" width="200"/> | 1 | as loaded | 21 min | 9.6 g |
+| `upper_part.stl` | <img src="print/png/upper_part.png" width="200"/> | 1 | as loaded | 36 min | 12 g |
+| **Total** | | | | **1 h 34 min** | **41 g** |
+
 ## Standard Hardware
 
 - Display: Guition ESP32-S3-4848S040 — 4″ IPS, 480×480, ST7701S display driver, GT911 touch, ESP32-S3 on board: https://de.aliexpress.com/item/1005006622809642.html
