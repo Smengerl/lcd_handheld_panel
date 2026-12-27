@@ -71,6 +71,10 @@ The STL files are already turned into print orientation: load them as they are (
 
 ## Assembly
 
+Flash the display once via USB before you close the case (see [Installation](#installation)) and test display and touch.
+
+Handle the LiPo battery with care: do not short, pierce, bend or heat it, and keep solder joints insulated.
+
 - Glue the magnetic ring and the charging coil into the lower part.
 - Route the cables through the opening in the middle part and place the middle part onto the lower part.
 - Glue the LiPo battery into the middle part and solder it and the charging coil to the charge controller of the Qi receiver.
