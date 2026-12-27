@@ -20,7 +20,7 @@
 
 ## Overview
 
-![Assembly overview](./print/zsb/full.png)
+![Assembly overview](./print/rendering/iso.png)
 
 ## Examples
 
@@ -65,9 +65,9 @@ The STL files are already turned into print orientation: load them as they are (
 
 - Display: Guition ESP32-S3-4848S040 — 4″ IPS, 480×480, ST7701S display driver, GT911 touch, ESP32-S3 on board: https://de.aliexpress.com/item/1005006622809642.html
 - Qi wireless charging receiver with integrated charge controller: https://de.aliexpress.com/item/1005005909809714.html
-- MagSafe-compatible magnetic ring: https://de.aliexpress.com/item/1005006588934001.html
-- LiPo battery 3.7 V, 500 mAh: https://de.aliexpress.com/item/1005006646150179.html
-- 4 sheet metal screws, 8 mm
+- MagSafe-compatible magnetic ring (the groove fits rings up to 55 mm outer and from 45 mm inner diameter, check the size before ordering): https://de.aliexpress.com/item/1005006588934001.html
+- LiPo battery 3.7 V, 500 mAh (the pocket is 40 × 30 × 5 mm, so for example size 503035 fits; a thicker cell would press on the display): https://de.aliexpress.com/item/1005006646150179.html
+- 4 sheet metal screws ST2.2 × 6.5 mm, pan head (DIN 7981 / ISO 7049)
 
 ## Assembly
 
@@ -75,13 +75,17 @@ Flash the display once via USB before you close the case (see [Installation](#in
 
 Handle the LiPo battery with care: do not short, pierce, bend or heat it, and keep solder joints insulated.
 
-- Glue the magnetic ring and the charging coil into the lower part.
+- Glue the magnetic ring into the groove of the lower part and the charging coil into its centre.
 - Route the cables through the opening in the middle part and place the middle part onto the lower part.
 - Glue the LiPo battery into the middle part and solder it and the charging coil to the charge controller of the Qi receiver.
 - Connect the display to the charge controller and place it on top.
-- Finally, place the upper part over the display and fasten it to the lower part using the sheet metal screws.
+- Finally, place the upper part over the display and fasten it to the lower part using the sheet metal screws. They cut their thread into the 1.8 mm holes: tighten them by hand only.
 
-<img src="./print/assembly.gif">
+| Lower part with magnetic ring and charging coil | Middle part with battery |
+| :---: | :---: |
+| <img src="./print/rendering/charging.png" width="400" alt="Magnetic ring and charging coil in the lower part"> | <img src="./print/rendering/battery.png" width="400" alt="Battery in the middle part"> |
+
+<img src="./print/assembly.gif" alt="Assembly animation">
 
 ## Software
 
@@ -117,7 +121,7 @@ It has no dependencies on a specific smart home, so it compiles and runs without
 Contributions are welcome!
 See `CONTRIBUTING.md` for details and follow the `CODE_OF_CONDUCT.md` when contributing.
 
-All .stl, .png, and assembly pictures are automatically exported via my Fusion add-in, see [here](https://github.com/smengerl/fusion-exporter).
+The STL files, part pictures and renderings are exported from the Fusion design with my [AutoExporter](https://github.com/Smengerl/fusion-exporter), see `CLAUDE.md`.
 
 ## License
 
