@@ -64,7 +64,7 @@ The STL files are already turned into print orientation: load them as they are (
 ## Standard Hardware
 
 - Display: Guition ESP32-S3-4848S040 — 4″ IPS, 480×480, ST7701S display driver, GT911 touch, ESP32-S3 on board: https://de.aliexpress.com/item/1005006622809642.html
-- Qi wireless charging receiver with integrated charge controller: https://de.aliexpress.com/item/1005005909809714.html
+- Qi wireless charging receiver (the linked one probably has **no charge controller**, see the warning under [Assembly](#assembly)): https://de.aliexpress.com/item/1005005909809714.html
 - MagSafe-compatible magnetic ring (the groove fits rings up to 55 mm outer and from 45 mm inner diameter, check the size before ordering): https://de.aliexpress.com/item/1005006588934001.html
 - LiPo battery 3.7 V, 500 mAh (the pocket is 40 × 30 × 5 mm, so for example size 503035 fits; a thicker cell would press on the display): https://de.aliexpress.com/item/1005006646150179.html
 - 4 sheet metal screws ST2.2 × 6.5 mm, pan head (DIN 7981 / ISO 7049)
@@ -74,6 +74,9 @@ The STL files are already turned into print orientation: load them as they are (
 Flash the display once via USB before you close the case (see [Installation](#installation)) and test display and touch.
 
 Handle the LiPo battery with care: do not short, pierce, bend or heat it, and keep solder joints insulated.
+
+> [!WARNING]
+> **Do not connect the battery to a Qi receiver that only has a 5 V output.** The linked receiver probably has no charge controller. A LiPo cell must not get more than 4.2 V, otherwise it can swell or catch fire. If your receiver has only two output wires (5 V and GND), do not build the battery version yet, and do not charge a device that is already wired this way. The right parts are being worked out in [issue 9](https://github.com/Smengerl/lcd_handheld_panel/issues/9).
 
 - Glue the magnetic ring into the groove of the lower part and the charging coil into its centre.
 - Route the cables through the opening in the middle part and place the middle part onto the lower part.
