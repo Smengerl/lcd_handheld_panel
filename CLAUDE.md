@@ -5,8 +5,26 @@
 | Files | Source |
 | ----- | ------ |
 | `print/stl`, `print/png`, `print/zsb`, `print/rendering` | Fusion design `Guition_Gehäuse`, [AutoExporter](#exporting-the-print-files) |
-| `print/assembly.gif` | Fusion design `Guition_Gehäuse`, storyboard in the workspace *Animation* |
+| `print/assembly.gif` | Fusion design `Guition_Gehäuse`, storyboard `Montage` in the workspace *Animation*, [video](#assembly-animation) |
+| `print/fusion_export.f3z` | Fusion design `Guition_Gehäuse`, [archive](#fusion-archive) |
 | `docs/hero.jpg`, `docs/examples` | drawn from the layout of the ESPHome configuration |
+
+## Assembly animation
+
+`print/assembly.gif` is the storyboard `Montage` of the design `Guition_Gehäuse` (14 s), published as a video and converted to GIF.
+It follows the assembly steps in `README.md`: if a step changes there, change the storyboard too.
+
+1. Open `Guition_Gehäuse`, switch to the workspace *Animation* and activate the storyboard `Montage`.
+2. Switch view recording **on** (*View*), otherwise the video ignores the camera moves. While it is on, do not zoom, pan or
+   orbit: each move is recorded.
+3. *Publish > Publish Video*: current storyboard, 800 x 600. Save as MP4 on the computer, outside this repository.
+4. Convert it from the root of this repository, with the path of the video instead of `panel.mp4`:
+
+   ```bash
+   ffmpeg -y -i panel.mp4 -vf "fps=10,split[a][b];[a]palettegen=max_colors=64:stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" -loop 0 print/assembly.gif
+   ```
+
+5. Close the design without saving.
 
 ## Exporting the print files
 
@@ -46,3 +64,8 @@ Expected result: `lower_part`, `middle_part`, `upper_part` (STL and picture), `p
 - Compare the screws and parts in `README.md` with `fusion_export.py --doc "Guition_Gehäuse" bom` (4 x ST2.2x6.5).
 - If an STL changed, slice it again and update weight and print time in `README.md`.
 - The design is kept read-only (limit of 10 editable documents). If you unlock it for a change, save and lock it again.
+
+## Fusion archive
+
+`print/fusion_export.f3z` is the complete design `Guition_Gehäuse` including the linked screws and storyboards. Save the design first, wait until the
+upload is finished, then *File > Export*, type *f3z*, on the computer. Do not switch to another design until the file is there.
