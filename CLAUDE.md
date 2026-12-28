@@ -54,7 +54,8 @@ Expected result: `lower_part`, `middle_part`, `upper_part` (STL and picture), `p
 - The chamfered feet of the four pegs on `lower_part` overlap the simplified display body: check them on the real device.
 - `Bohrung2` is a plain 1.8 mm core hole for ST2.2, `Bohrung1` the 2.4 mm clearance hole in `upper_part`.
 - Named views (`fusion_export.py --doc "Guition_Gehäuse" views`): `iso`, `battery` (without display and upper part),
-  `charging` (lower part only). For `full.png` show everything.
+  `charging` (lower part only). For `full.png` show everything and set the isometric home view: the picture uses
+  the view that is active during the export.
 
 ### After the export
 
